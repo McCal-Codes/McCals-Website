@@ -111,7 +111,7 @@
     "globals": "^17.11.0",
     "http-server": "^14.1.1",
     "husky": "^9.1.7",
-    "lighthouse": "^12.6.1",
+    "lighthouse": "^13.6.0",
     "lint-staged": "^17.3.0",
     "nodemon": "^3.1.14",
     "open": "^11.0.1",
@@ -148,6 +148,6 @@
     "lottie-web": "^5.13.0",
     "multer": "^2.4.0",
     "redis": "^6.1.0",
-    "zod": "^4.3.6"
+    "zod": "^4.6.7"
   }
 }
