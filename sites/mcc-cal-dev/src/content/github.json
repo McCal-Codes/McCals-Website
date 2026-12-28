@@ -1,6 +1,6 @@
 {
   "generatedBy": "sites/mcc-cal-dev/scripts/sync-github.js",
-  "generatedAt": "2026-12-27T22:27:53.151Z",
+  "generatedAt": "2026-12-28T16:56:57.457Z",
   "repos": [
     {
       "slug": "terranova",
@@ -24,7 +24,7 @@
         }
       ],
       "createdAt": "2026-03-10",
-      "pushedAt": "2026-12-27",
+      "pushedAt": "2026-12-28",
       "defaultBranch": "main",
       "stars": 4,
       "forks": 0,
@@ -158,11 +158,11 @@
       "languages": [
         {
           "name": "TypeScript",
-          "percent": 94
+          "percent": 93
         },
         {
           "name": "JavaScript",
-          "percent": 4
+          "percent": 5
         }
       ],
       "createdAt": "2026-07-02",
